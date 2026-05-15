@@ -1,0 +1,67 @@
+WORK CITED — Geological Carbon Cycle Simulation
+================================================
+
+1. NASA Earth Observatory — "The Carbon Cycle"
+   URL: https://earthobservatory.nasa.gov/features/CarbonCycle
+   Used for: Carbon reservoir sizes (atmosphere ~720 GtC, ocean ~38,000 GtC),
+   overview of slow vs. fast carbon cycle distinction, flux magnitudes
+   (10-100 million metric tons of carbon per year through the geological cycle).
+
+2. Wikipedia — "Carbon Cycle"
+   URL: https://en.wikipedia.org/wiki/Carbon_cycle
+   Used for: Reservoir values including sedimentary carbonates (>60,000,000 GtC),
+   kerogens (15,000,000 GtC), fossil fuel breakdown (coal 3,510 GtC, oil 230 GtC,
+   gas 140 GtC, peat 250 GtC), atmosphere (720 GtC), ocean (38,400 GtC).
+   Timescale of 100-200 million years for the geological carbon cycle.
+
+3. Wikipedia — "Carbonate-Silicate Cycle"
+   URL: https://en.wikipedia.org/wiki/Carbonate%E2%80%93silicate_cycle
+   Used for: Chemical reactions of the geological carbon cycle:
+   - Silicate weathering: 2CO2 + H2O + CaSiO3 -> Ca2+ + 2HCO3- + SiO2
+   - Marine carbonate precipitation: Ca2+ + 2HCO3- -> CaCO3 + CO2 + H2O
+   - Subduction metamorphism: CaCO3 + SiO2 -> CaSiO3 + CO2
+   Also used for: The geological thermostat concept (negative feedback between
+   CO2, temperature, and weathering rate). Rock reservoir holding ~99.6% of
+   Earth's carbon.
+
+4. Frontiers in Earth Science — "Deep Carbon Cycling Over the Past 200 Million
+   Years: A Review of Fluxes in Different Tectonic Settings"
+   URL: https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00263/full
+   Used for: Volcanic and metamorphic degassing flux (~0.08-0.1 GtC/yr),
+   net outgassing averaging ~50 Mt C/yr more than ingassing over the last
+   200 Ma, subduction zone carbon recycling rates.
+
+5. GeoScienceWorld / Geology — "Silicate weathering, volcanic degassing,
+   and the climate tug of war"
+   URL: https://pubs.geoscienceworld.org/gsa/geology/article/45/8/763/350516
+   Used for: Balance between volcanic CO2 flux and silicate weathering CO2
+   removal (~515 Mt/yr from silicate weathering), confirmation that these
+   two processes must balance on timescales of 0.5 Ma or more.
+
+6. Science — "How temperature-dependent silicate weathering acts as Earth's
+   geological thermostat"
+   URL: https://www.science.org/doi/10.1126/science.add2922
+   Used for: Confirmation that silicate weathering rate increases with
+   temperature, creating a negative feedback loop that stabilizes climate.
+   Prevents runaway greenhouse (Venus-like) or permanent icehouse (Snowball
+   Earth) conditions.
+
+7. NOAA Global Monitoring Laboratory — "The Carbon Budget"
+   URL: https://gml.noaa.gov/education/info_activities/pdfs/TBI_the_carbon_budget.pdf
+   Used for: Surface ocean carbon (~900 GtC), deep ocean carbon (~37,100 GtC),
+   ocean-atmosphere exchange rates, general carbon budget framework.
+
+8. NOAA PMEL — "Carbon Cycle"
+   URL: https://www.pmel.noaa.gov/co2/story/Carbon+Cycle
+   Used for: Overview of ocean carbon uptake processes, dissolved inorganic
+   carbon distribution, and the role of marine organisms in the carbon cycle.
+
+9. PMC / Nature Communications — "Closing the geologic carbon cycle"
+   URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC11494303/
+   Used for: Subduction flux rates (~0.02-0.05 GtC/yr), organic carbon
+   burial rates (~0.05-0.1 GtC/yr), carbonate burial rates (~0.15-0.2 GtC/yr).
+
+10. University of New Hampshire — Globe Carbon Cycle Project
+    URL: http://globecarboncycle.unh.edu/CarbonPoolsFluxes.shtml
+    Used for: Cross-referencing carbon pool and flux values, general
+    framework of carbon reservoirs and exchange rates.
